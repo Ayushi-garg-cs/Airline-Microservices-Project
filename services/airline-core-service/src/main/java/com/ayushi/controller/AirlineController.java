@@ -1,4 +1,4 @@
-package com.ayushi;
+package com.ayushi.controller;
 
 import com.ayushi.enums.AirlineStatus;
 import com.ayushi.payload.request.AirlineRequest;
