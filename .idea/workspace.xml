@@ -5,39 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="75e8956a-1281-4009-85e7-9046e90143dc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/enums/AircraftStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/enums/FlightStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/AircraftRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FlightInstanceRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FlightRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/AircraftResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FlightInstanceResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FlightResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/controller/AircraftController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/mapper/AircraftMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/model/Aircraft.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/repository/AircraftRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/services/AircraftService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/services/impl/AircraftServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/controller/FlightController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/mapper/FlightInstanceMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/mapper/FlightMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/model/Flight.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/model/FlightInstance.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/repository/FlightInstanceRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/repository/FlightRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/FlightInstanceService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/FlightService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/impl/FlightInstanceServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/impl/FlightServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FlightScheduleRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FlightScheduleResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/controller/FlightInstanceController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/controller/FlightScheduleController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/mapper/FlightScheduleMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/model/FlightSchedule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/repository/FlightScheduleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/FlightScheduleService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/impl/FlightScheduleServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/AirlineController.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/controller/AirlineController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/AirlineCoreServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/AirlineCoreServiceApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/airline-core-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/services/airline-core-service/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
