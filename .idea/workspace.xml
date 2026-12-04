@@ -5,16 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="75e8956a-1281-4009-85e7-9046e90143dc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FlightScheduleRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FlightScheduleResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/controller/FlightInstanceController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/controller/FlightScheduleController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/mapper/FlightScheduleMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/model/FlightSchedule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/repository/FlightScheduleRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/FlightScheduleService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/flight-service/src/main/java/com/ayushi/service/impl/FlightScheduleServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/enums/CabinClassType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/Fare.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/location-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/location-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,23 +39,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AirlineCoreServiceApplication.executor": "Run",
-    "Application.FlightServiceApplication.executor": "Run",
-    "Application.LocationServiceApplication.executor": "Run",
-    "Application.UserServiceApplication.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/ayush/OneDrive/Documents/Airline/microservices",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AirlineCoreServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FlightServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LocationServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UserServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ayush/OneDrive/Documents/Airline/microservices&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.ayushi.payload.response" />
@@ -79,5 +77,17 @@
       <updated>1789833763267</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-field">
+          <url>file://$PROJECT_DIR$/services/airline-core-service/src/main/java/com/ayushi/model/Aircraft.java</url>
+          <line>56</line>
+          <properties field="premiumEconomySeats" class="com.ayushi.model.Aircraft" />
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

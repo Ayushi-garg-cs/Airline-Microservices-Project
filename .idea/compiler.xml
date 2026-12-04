@@ -11,6 +11,7 @@
         <module name="user-service" />
         <module name="airline-core-service" />
         <module name="flight-service" />
+        <module name="pricing-service" />
       </profile>
       <profile name="Annotation profile for Airline System" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -29,6 +30,7 @@
       <module name="common-lib" options="-parameters" />
       <module name="flight-service" options="-parameters" />
       <module name="location-service" options="-parameters" />
+      <module name="pricing-service" options="-parameters" />
       <module name="user-service" options="-parameters" />
     </option>
   </component>
