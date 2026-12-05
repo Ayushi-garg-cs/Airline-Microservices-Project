@@ -5,14 +5,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="75e8956a-1281-4009-85e7-9046e90143dc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/enums/CabinClassType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/Fare.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/embeddable/BoardingBenefits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/embeddable/FlexibilityBenefits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/embeddable/InFlightBenefits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/embeddable/PremiumServiceBenefits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/embeddable/SeatBenefits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/BaggagePolicyRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FareRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/request/FareRulesRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/BaggagePolicyResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FareResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-lib/src/main/java/com/ayushi/payload/response/FareRulesResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/controller/BaggagePolicyController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/controller/FareController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/controller/FareRulesController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/mapper/BaggagePolicyMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/mapper/FareMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/mapper/FareRulesMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/BaggagePolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/FareRules.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/repository/BaggagePolicyRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/repository/FareRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/repository/FareRuleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/BaggagePolicyService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/FareRulesService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/FareService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/impl/BaggagePolicyServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/impl/FareRulesServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/service/impl/FareServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/location-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/location-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/Fare.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/pricing-service/src/main/java/com/ayushi/model/Fare.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,6 +80,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.ayushi.embeddable" />
       <recent name="com.ayushi.payload.response" />
     </key>
   </component>

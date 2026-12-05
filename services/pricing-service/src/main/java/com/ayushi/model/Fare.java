@@ -1,5 +1,6 @@
 package com.ayushi.model;
 
+import com.ayushi.embeddable.*;
 import com.ayushi.enums.CabinClassType;
 import jakarta.persistence.*;
 import lombok.*;
@@ -50,31 +51,31 @@ public class Fare {
     private String fareLabel;
 
 
-//    @OneToOne(mappedBy = "fare", cascade = CascadeType.ALL, orphanRemoval = true)
-//    private BaggagePolicy baggagePolicy;
+    @OneToOne(mappedBy = "fare", cascade = CascadeType.ALL, orphanRemoval = true)
+    private BaggagePolicy baggagePolicy;
 
 
-//    @OneToOne(mappedBy = "fare", cascade = CascadeType.ALL, orphanRemoval = true)
-//    private FareRules fareRules;
+    @OneToOne(mappedBy = "fare", cascade = CascadeType.ALL, orphanRemoval = true)
+    private FareRules fareRules;
 
-//    @Embedded
-//    private SeatBenefits seatBenefits=new SeatBenefits();
-//
-//    @Embedded
-//    private BoardingBenefits boardingBenefits = new BoardingBenefits();
-//
-//    @Embedded
-//    @Builder.Default
-//    private InFlightBenefits inFlightBenefits = new InFlightBenefits();
-//
-//    @Embedded
-//    @Builder.Default
-//    private FlexibilityBenefits flexibilityBenefits = new FlexibilityBenefits();
-//
-//
-//    @Embedded
-//    @Builder.Default
-//    private PremiumServiceBenefits premiumServiceBenefits = new PremiumServiceBenefits();
+    @Embedded
+    private SeatBenefits seatBenefits=new SeatBenefits();
+
+    @Embedded
+    private BoardingBenefits boardingBenefits = new BoardingBenefits();
+
+    @Embedded
+    @Builder.Default
+    private InFlightBenefits inFlightBenefits = new InFlightBenefits();
+
+    @Embedded
+    @Builder.Default
+    private FlexibilityBenefits flexibilityBenefits = new FlexibilityBenefits();
+
+
+    @Embedded
+    @Builder.Default
+    private PremiumServiceBenefits premiumServiceBenefits = new PremiumServiceBenefits();
 
     @CreationTimestamp
     private Instant createdAt;
